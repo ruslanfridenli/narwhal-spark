@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — narwhal spark — sort spectrum
+- patch 8 — narwhal spark — sort spectrum
