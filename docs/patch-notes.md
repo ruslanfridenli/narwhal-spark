@@ -171,3 +171,4 @@
 - patch 77 — narwhal spark — sort spectrum
 - patch 78 — narwhal spark — sort spectrum
 - patch 79 — narwhal spark — sort spectrum
+- patch 80 — narwhal spark — sort spectrum
