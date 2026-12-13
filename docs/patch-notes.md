@@ -266,3 +266,4 @@
 - patch 81 — narwhal spark — sort spectrum
 - patch 82 — narwhal spark — sort spectrum
 - patch 83 — narwhal spark — sort spectrum
+- patch 84 — narwhal spark — sort spectrum
