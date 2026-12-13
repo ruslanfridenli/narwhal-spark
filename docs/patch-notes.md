@@ -498,3 +498,4 @@
 - patch 244 — narwhal spark — sort spectrum
 - patch 245 — narwhal spark — sort spectrum
 - patch 246 — narwhal spark — sort spectrum
+- patch 247 — narwhal spark — sort spectrum
