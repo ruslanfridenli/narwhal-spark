@@ -226,3 +226,4 @@
 - patch 36 — narwhal spark — sort spectrum
 - patch 37 — narwhal spark — sort spectrum
 - patch 38 — narwhal spark — sort spectrum
+- patch 39 — narwhal spark — sort spectrum
